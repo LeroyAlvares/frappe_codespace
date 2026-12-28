@@ -1,6 +1,6 @@
 # Frappe v16 on GitHub Codespaces
 
-A development setup for Frappe `version-16`, adapted from [ankush/frappe_codespace](https://github.com/ankush/frappe_codespace) (MIT licence, keep `license.txt` in your fork).
+A development setup for Frappe `version-16`, adapted from [ankush/frappe_codespace](https://github.com/ankush/frappe_codespace) (MIT licence).
 
 The Codespace creates a bench automatically. **You create the site yourself.**
 
