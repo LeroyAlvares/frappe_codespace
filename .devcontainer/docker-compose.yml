@@ -1,12 +1,12 @@
 version: "3.7"
 services:
   mariadb:
-    image: mariadb:10.6
+    image: mariadb:11.8
     command:
       - --character-set-server=utf8mb4
       - --collation-server=utf8mb4_unicode_ci
       - --skip-character-set-client-handshake
-      - --skip-innodb-read-only-compressed # Temporary fix for MariaDB 10.6
+      - --innodb-snapshot-isolation=OFF
     environment:
       MYSQL_ROOT_PASSWORD: 123
     volumes:
@@ -26,8 +26,8 @@ services:
   redis-queue:
     image: redis:alpine
 
-  redis-socketio:
-    image: redis:alpine
+  #redis-socketio:
+    #image: redis:alpine
 
   frappe:
     image: frappe/bench:latest
